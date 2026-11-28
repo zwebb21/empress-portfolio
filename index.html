@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Empress | Visual Merchandising</title>
+    <link rel="stylesheet" href="assets/bootstrap.min.css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="desktop">
+      <div class="workspace">
+        <!-- Navigation starts here  -->
+        <nav class="shortcuts" aria-label="Desktop shortcuts">
+          <button class="shortcut" type="button" data-window="computer">
+            <span class="icon computer" aria-hidden="true"></span>My Computer
+          </button>
+          <button class="shortcut" type="button" data-window="internet">
+            <span class="icon internet" aria-hidden="true"></span>Internet
+          </button>
+          <button class="shortcut" type="button" data-window="work">
+            <span class="icon work" aria-hidden="true"></span>My Work
+          </button>
+          <button class="shortcut" type="button" data-window="document">
+            <span class="icon document" aria-hidden="true"></span>Document
+          </button>
+          <button class="shortcut" type="button" data-window="about">
+            <span class="icon about" aria-hidden="true"></span>About Me
+          </button>
+          <button class="shortcut" type="button" data-window="notes">
+            <span class="icon notes" aria-hidden="true"></span>Notepad
+          </button>
+        </nav>
+
+        <header class="hero">
+          <h1>
+            <img
+              class="beads"
+              src="assets/title.png"
+              alt="Visual Merchandiser"
+            />
+          </h1>
+          <div class="toast-art">
+            <img src="assets/toast.png" alt="" />
+            <p class="signature">by<br />Empress</p>
+          </div>
+          <img class="teacher" src="assets/teacher2.png" alt="" />
+        </header>
+
+        <!-- spotify preview  -->
+        <aside class="spotify-window" aria-label="Spotify player">
+          <div class="titlebar">
+            <h2>Spotify</h2>
+          </div>
+
+          <iframe
+            class="spotify-embed"
+            title="Passion by PinkPantheress on Spotify"
+            src="https://open.spotify.com/embed/track/0QezBrYzFFT0f68zK6EvZI"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+          ></iframe>
+        </aside>
+      </div>
+
+      <footer class="taskbar">
+        <button
+          class="retro-button fw-bold"
+          id="start-button"
+          type="button"
+          aria-controls="start-menu"
+          aria-expanded="false"
+        >
+          ▦ Start
+        </button>
+        <nav
+          class="start-menu"
+          id="start-menu"
+          aria-label="Start shortcuts"
+          hidden
+        >
+          <button type="button" data-window="work">My Work</button>
+          <button type="button" data-window="about">About Me</button>
+          <button type="button" data-window="document">Document</button>
+          <button type="button" data-window="notes">Notepad</button>
+        </nav>
+        <small>Empress</small>
+        <time class="clock" id="clock"></time>
+      </footer>
+    </main>
+
+    <dialog class="window" aria-labelledby="window-title" id="desktop-window">
+      <div class="titlebar">
+        <h2 id="window-title"></h2>
+        <form method="dialog">
+          <button class="retro-button" aria-label="Close window" autofocus>
+            ×
+          </button>
+        </form>
+      </div>
+      <div class="sheet" id="window-content"></div>
+    </dialog>
+
+    <!-- Edit each template to change what opens from a desktop shortcut. -->
+    <template id="about" data-title="About Me · Notepad">
+      <div class="container-fluid px-0">
+        <div class="row g-4 align-items-start">
+          <div class="col-md-7">
+            <h3 class="h4">Hi, my name is Empress.</h3>
+            <p>
+              I’m a visual merchandiser with a passion for transforming retail
+              spaces into engaging, story-driven experiences that connect with
+              customers and elevate brands.
+            </p>
+            <p>
+              Through creative displays, thoughtful styling, and attention to
+              detail, I focus on creating environments that are both visually
+              impactful and commercially effective.
+            </p>
+            <p class="">
+              My work combines creativity with strategy, balancing aesthetics,
+              seasonal trends, and customer behavior to bring products to life
+              in a way that feels inspiring and memorable.
+            </p>
+            <p class="mb-2">
+              I enjoy the process of turning ideas into immersive visual
+              experiences and take pride in creating displays that strengthen
+              brand identity while enhancing the overall shopping experience.
+            </p>
+          </div>
+          <figure class="col-md-5 mb-0 text-center">
+            <img
+              class="portrait img-fluid"
+              src="assets/empress.png"
+              alt="Illustrated portrait of Empress"
+            />
+            <figcaption class="small mt-2">Empress</figcaption>
+          </figure>
+        </div>
+      </div>
+    </template>
+
+    <template id="work" data-title="My Work · Folder">
+      <div class="container-fluid px-0">
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3">
+          <div class="col">
+            <figure class="project mb-0">
+              <a href="assets/palette.png" target="_blank" rel="noopener"
+                ><img
+                  src="assets/palette.png"
+                  alt="Open the seasonal display and color palette image"
+              /></a>
+              <figcaption class="p-2">
+                Seasonal display &amp; palette
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col">
+            <figure class="project mb-0">
+              <a href="assets/accessories.png" target="_blank" rel="noopener"
+                ><img
+                  src="assets/accessories.png"
+                  alt="Open the handbag and sunflower display image"
+              /></a>
+              <figcaption class="p-2">Accessories display</figcaption>
+            </figure>
+          </div>
+          <div class="col">
+            <figure class="project mb-0">
+              <a href="assets/tableware.png" target="_blank" rel="noopener"
+                ><img
+                  src="assets/tableware.png"
+                  alt="Open the tabletop and pantry display image"
+              /></a>
+              <figcaption class="p-2">Tabletop &amp; pantry display</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </template>
+
+    <template id="document" data-title="Document">
+      <p class="mb-0">Résumé preview coming soon.</p>
+      <!-- When Empress supplies her PDF, add a link to assets/empress-resume.pdf here. -->
+    </template>
+
+    <template id="notes" data-title="Untitled · Notepad">
+      <label class="form-label" for="desktop-note">Leave yourself a note</label>
+      <textarea
+        class="form-control"
+        id="desktop-note"
+        rows="5"
+        placeholder="Type a note…"
+      ></textarea>
+      <p class="small mt-2 mb-0">
+        This note stays open for your current visit.
+      </p>
+    </template>
+
+    <template id="computer" data-title="My Computer · Fridge">
+      <button class="retro-button fridge" type="button" aria-expanded="false">
+        <img src="assets/fridge.png" alt="" />
+        <span>Open the fridge</span>
+      </button>
+    </template>
+
+    <template id="internet" data-title="Internet">
+      <p class="mb-0">Portfolio links coming soon.</p>
+      <!-- Add Empress’s approved links here. -->
+    </template>
+
+    <script src="script.js"></script>
+  </body>
+</html>
